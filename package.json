@@ -1,0 +1,32 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "BackendForKrishiSalaahOjasvi2004",
+  "main": "server.js",
+  "scripts": {
+    "test": "test",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ojasvi2004/KrishiSalaahServer.git"
+  },
+  "author": "Ojasvi2004",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ojasvi2004/KrishiSalaahServer/issues"
+  },
+  "homepage": "https://github.com/Ojasvi2004/KrishiSalaahServer#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^1.41.3",
+    "dotenv": "^17.2.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "multer-storage-cloudinary": "^4.0.0",
+    "node-fetch": "^3.3.2",
+    "nodemon": "^3.1.10",
+    "transformers": "^3.1.0"
+  }
+}
